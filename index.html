@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AdminPanel</title>
+  <!-- Font Awesome CDN (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Enlace a tu CSS -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Header Principal -->
+  <header class="header">
+    <div class="header-content">
+      <h1 class="logo">AdminPanel</h1>
+      <div class="user-info">
+        <span class="user-name">Juan Pérez</span>
+        <div class="user-avatar">JP</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenedor Principal -->
+  <div class="main-container">
+    <aside class="sidebar">
+      <nav class="sidebar-nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#dashboard" class="nav-link active">
+              <span class="nav-icon">📊</span>
+              <span class="nav-text">Dashboard</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#usuarios" class="nav-link">
+              <span class="nav-icon">👥</span>
+              <span class="nav-text">Usuarios</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#productos" class="nav-link">
+              <span class="nav-icon">📦</span>
+              <span class="nav-text">Productos</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#ventas" class="nav-link">
+              <span class="nav-icon">💰</span>
+              <span class="nav-text">Ventas</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#configuracion" class="nav-link">
+              <span class="nav-icon">⚙️</span>
+              <span class="nav-text">Configuración</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="content-header">
+        <h2 class="page-title">Dashboard</h2>
+        <p class="page-description">Vista general del sistema</p>
+      </div>
+      <!-- Contenido de Ejemplo -->
+<section class="content-section">
+    <div class="section-card">
+        <h3 class="section-title">Actividad Reciente</h3>
+        <div class="activity-list">
+            <div class="activity-item">
+                <div class="activity-icon">📝</div>
+                <div class="activity-content">
+                    <p class="activity-text">Nuevo usuario registrado</p>
+                    <span class="activity-time">Hace 5 minutos</span>
+                </div>
+            </div>
+            <div class="activity-item">
+                <div class="activity-icon">🛒</div>
+                <div class="activity-content">
+                    <p class="activity-text">Venta completada #1234</p>
+                    <span class="activity-time">Hace 15 minutos</span>
+                </div>
+            </div>
+            <div class="activity-item">
+                <div class="activity-icon">📦</div>
+                <div class="activity-content">
+                    <p class="activity-text">Producto actualizado</p>
+                    <span class="activity-time">Hace 1 hora</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+      <!-- Tarjetas de Estadísticas -->
+<section class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <div class="stat-info">
+                <h3 class="stat-number">1,234</h3>
+                <p class="stat-label">Usuarios</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">📦</div>
+            <div class="stat-info">
+                <h3 class="stat-number">567</h3>
+                <p class="stat-label">Productos</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">💰</div>
+            <div class="stat-info">
+                <h3 class="stat-number">$12,345</h3>
+                <p class="stat-label">Ventas</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">📈</div>
+            <div class="stat-info">
+                <h3 class="stat-number">89%</h3>
+                <p class="stat-label">Crecimiento</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+      <!-- Actividad reciente -->
+      <section class="content-section">
+        <div class="section-card">
+          <h3 class="section-title">Actividad Reciente</h3>
+          <div class="activity-list">
+            <div class="activity-item">
+              <div class="activity-icon">📝</div>
+              <div class="activity-content">
+                <p class="activity-text">Nuevo usuario registrado</p>
+                <span class="activity-time">Hace 5 minutos</span>
+              </div>
+            </div>
+            <!-- Más items -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
